@@ -1,0 +1,14 @@
+{
+  "inherit_from": [
+    "/Users/adi/.databricks/labs/remorph-transpilers/bladebridge/lib/.venv/lib/python3.11/site-packages/databricks/labs/bladebridge/Converter/Configs/MSSQL/mssql_procs2databricks_sql_python.json"
+  ],
+  "target_sql_file_header": "USE CATALOG dev;",
+  "line_subst": [
+    { "from": "\\[raw\\]\\.",   "to": "bronze." },
+    { "from": "\\[ods\\]\\.",   "to": "silver." },
+    { "from": "\\[dw\\]\\.",    "to": "gold."   },
+    { "from": "\\braw\\b\\.",   "to": "bronze." },
+    { "from": "\\bods\\b\\.",   "to": "silver." },
+    { "from": "\\bdw\\b\\.",    "to": "gold."   }
+  ]
+}
